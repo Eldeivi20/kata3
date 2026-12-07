@@ -1,0 +1,26 @@
+{
+  "results": [
+    {
+      "gender": "female",
+      "name": { "title": "Ms", "first": "Lucía", "last": "Núñez" },
+      "email": "lucia.nunez@example.com",
+      "dob": { "date": "1990-05-03T10:15:00.000Z", "age": 35 },
+      "picture": { "large": "https://randomuser.me/api/portraits/women/12.jpg" }
+    },
+    {
+      "gender": "male",
+      "name": { "title": "Mr", "first": "Brad", "last": "Gibson" },
+      "email": "brad.gibson@example.com",
+      "dob": { "date": "1993-07-20T09:44:18.674Z", "age": 32 },
+      "picture": { "large": "https://randomuser.me/api/portraits/men/75.jpg" }
+    },
+    {
+      "gender": "female",
+      "name": { "title": "Miss", "first": "Anna", "last": "Schmidt" },
+      "email": "anna.schmidt@example.com",
+      "dob": { "date": "1978-11-02T22:01:12.000Z", "age": 47 },
+      "picture": { "large": "https://randomuser.me/api/portraits/women/33.jpg" }
+    }
+  ],
+  "info": { "seed": "kata3", "results": 3, "page": 1, "version": "1.4" }
+}
